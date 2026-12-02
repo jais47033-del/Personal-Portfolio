@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"
+        <title>Jaishree | Personal Portfolio</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <header>
+            <nav>
+                <h2 class="logo">Jaishree.</h2>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#education">Education</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact"><Contact</a></li>
+                </ul>
+                <button id=""themeBtn">🌙</button>
+            </nav>
+        </header>
+
+        <!--Home Section-->
+        <section id="home">
+            <div class="home-content">
+                <h3>Hello, I'm</h3>
+                <h1>D. Jaishree</h1>
+                <h2>AI & Data Science Student</h2>
+                <p>
+                    Passionate about technology, programming web development and Artificial Intelligence.
+                </p>
+                <a href="#contact" class="btn">Contact me</a>
+            </div>
+        </section>
+
+         <!-- About Section -->
+    <section id="about">
+        <h2>About Me</h2>
+        <p>
+            I am an enthusiastic Artificial Intelligence and Data Science
+            student who loves learning new technologies, developing
+            projects and improving my programming skills.
+        </p>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education">
+        <h2>Education</h2>
+
+        <div class="card">
+            <h3>B.Tech - Artificial Intelligence and Data Science</h3>
+            <p>Arunai Engineering College</p>
+            <p>Expected Graduation: 2028</p>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+        <h2>Technical Skills</h2>
+
+        <div class="skills-container">
+            <span>Python</span>
+            <span>Java</span>
+            <span>SQL</span>
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+            <span>Machine Learning</span>
+        </div>
+    </section>
+
+   <!-- Projects Section -->
+<section id="projects">
+
+    <h2>My Projects</h2>
+
+    <div class="projects-container">
+
+        <div class="project-card">
+            <h3>🏥 SmartCare – Smart Hospital OP Token System</h3>
+
+            <p>
+                A web-based hospital appointment and token
+                management system that helps patients track
+                their OP queue status and estimated waiting time.
+            </p>
+
+            <h4>Technologies Used</h4>
+
+            <p>Python | Flask | SQLite | HTML | CSS</p>
+
+            <a href="https://github.com/jais47033-del/Smart-Hospital-Op-System"
+               target="_blank" class="project-btn">
+               View on GitHub
+            </a>
+
+        </div>
+
+        <div class="project-card">
+            <h3>💻 Personal Portfolio Website</h3>
+
+            <p>
+                A responsive personal portfolio website
+                developed to showcase my education,
+                technical skills and projects.
+            </p>
+
+            <h4>Technologies Used</h4>
+
+            <p>HTML | CSS | JavaScript</p>
+
+            <a href="#home" class="project-btn">
+                View Portfolio
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+   
+<!-- Contact Section -->
+<section id="contact">
+
+    <h2>Contact Me</h2>
+
+    <p class="contact-description">
+        I'm always interested in learning new technologies,
+        collaborating on projects and exploring internship opportunities.
+    </p>
+
+    <div class="contact-container">
+
+        <a href="mailto:jais47033@gmail.com" class="contact-btn">
+            📧 Email Me
+        </a>
+
+        <a href="https://github.com/jaishree"
+           target="_blank" class="contact-btn">
+            💻 GitHub
+        </a>
+
+        <a href="linkdin.com/in/jaishree-dhinakaran-219b5532b"
+           target="_blank" class="contact-btn">
+            🔗 LinkedIn
+        </a>
+
+    </div>
+
+</section>
+
+    <footer>
+        <p>© 2026 Jaishree | Personal Portfolio</p>
+    </footer>
+
+    <script src="./script.js"></script>
+    </body>
+</html>
+
+/* Projects Design */
+
+.projects-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.project-card {
+    background: white;
+    padding: 30px;
+    width: 320px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-10px);
+}
+
+.project-card h3 {
+    color: #5141a5;
+    margin-bottom: 15px;
+}
+
+.project-card h4 {
+    margin: 15px 0;
+}
+
+.project-card p {
+    line-height: 1.7;
+}
+
+.project-btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 20px;
+    background: #5141a5;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+}
+
+.project-btn:hover {
+    background: #a78bfa;
+}
+
+/* Contact Section */
+
+.contact-description {
+    max-width: 600px;
+    margin: auto;
+    line-height: 1.8;
+}
+
+.contact-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.contact-btn {
+    background: #5141a5;
+    color: white !important;
+    padding: 15px 25px;
+    border-radius: 10px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.contact-btn:hover {
+    background: #a78bfa;
+    transform: translateY(-5px);
+}
